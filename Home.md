@@ -9,3 +9,8 @@ In order to make meaningful comparisons, the 1999 Median Household Income was co
 
 ![Figure 1. Median Income Index (2000 and 2013)](https://github.com/krishnan-viswanathan/Leon-County-Income/blob/Data/Data/index.JPG)
 **Figure 1. Median Income Index (2000 and 2013)**
+
+**_Figure 2_** shows the distribution of Median Income based on the Index of the census tract with the lowest income. As the figure shows, a significant number of Census Tracts (three out of four) have median incomes at least 2.5 times the lowest median income. 
+
+![Figure 2. Median Income Distribution](https://github.com/krishnan-viswanathan/Leon-County-Income/blob/Data/Data/IncDist.jpeg)
+**Figure 2. Median Income Index Distribution (2000 and 2013)**
