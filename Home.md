@@ -15,7 +15,7 @@ In order to make meaningful comparisons, the 1999 Median Household Income was co
 **Figure 2. Median Income Index Distribution (2000 and 2013)**
 
 ## Spatial Distribution
-In order to determine the spatial distribution of Income, the 2013 data was mapped to 2013 census tract shapefiles from the Census Bureau and **_Figure 3_** shows the median income by Census Tract and **_Figure 4_** shows the pattern of income distribution as indexed to the census tract with the lowest income. As expected, most of the highest incomes in Leon County is clustered towards the North and East with census tracts having incomes upto 10 to 11 times the base income.
+In order to determine the spatial distribution of Income, the 2013 data was mapped to 2013 census tract shapefiles from the Census Bureau and **_Figure 3_** shows the median income by Census Tract and **_Figure 4_** shows the pattern of income distribution as indexed to the census tract with the lowest income. As expected, most of the highest incomes in Leon County is clustered towards the North and East with some census tracts having incomes upto 10 to 11 times the base income.
 
 ![Figure 3. Median Income by Tract](https://github.com/krishnan-viswanathan/Leon-County-Income/blob/MXD/MXD/MedianIncomeTract13.jpg)
 **Figure 3. Median Income by Tract (2013)**
@@ -27,4 +27,4 @@ In order to determine the spatial distribution of Income, the 2013 data was mapp
 The data shows a clear spatial distribution of income with higher incomes clustered to the North and East of the county. Spatial trends were not possible since the Census 2000 shapefile tract numbers does not seem to correspond with the Income files that were downloaded from AFF2.
 
 ## Data Sources
-All data used in this are in this **[repository](https://github.com/krishnan-viswanathan/Leon-County-Income)**. Look at the Data and MXD branches of the repository to access the original data/shapefiles and the map files. respectively. 
+All data used in this analysis are in the **[repository](https://github.com/krishnan-viswanathan/Leon-County-Income)**. Look at the Data and MXD branches of the repository to access the original data/shapefiles and the map files respectively. 
