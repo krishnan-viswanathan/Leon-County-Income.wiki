@@ -21,7 +21,7 @@ In order to determine the spatial distribution of Income, the 2013 data was mapp
 **Figure 3. Median Income by Tract (2013)**
 
 ![Figure 4. Median Income Index (2013)](https://github.com/krishnan-viswanathan/Leon-County-Income/blob/MXD/MXD/MedianIncomeMap.jpg)
-Figure 4. Median Income Index (2013)
+**Figure 4. Median Income Index (2013)**
 
 ## Summary
 The data shows a clear spatial distribution of income with higher incomes clustered to the North and East of the county. Spatial trends were not possible since the Census 2000 shapefile tract numbers does not seem to correspond with the Income files that were downloaded from AFF2.
