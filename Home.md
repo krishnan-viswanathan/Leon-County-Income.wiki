@@ -1,5 +1,5 @@
 # Leon-County-Income
-This page was created to test the proposition that Tallahassee is the most [economically segregated](http://www.citylab.com/work/2015/02/americas-most-economically-segregated-cities/385709/) city in America. As part of this exercise the Census 2000 (Median Household Income in 1999) census tract data and ACS 2009 -- 2013 (Median Household Income in 2013) was taken and compared to see changes between 2000 and 2013. 
+This page was created to test the proposition that Tallahassee is the most [economically segregated](http://www.citylab.com/work/2015/02/americas-most-economically-segregated-cities/385709/) city in America. As part of this exercise Census 2000 (Median Household Income in 1999) and ACS 2009 - 2013 (Median Household Income in 2013) census tract data was taken and compared to see changes between 2000 and 2013. 
 
 ## Data
 The data used for this exercise is the 2000 Census and ACS 2009 -- 2013 which are available in the Data Repository along with the shapefiles for 2000 and 2013. Note that in 2000 Leon County had 48 Tracts and in 2013 there are 68 Tracts.
@@ -24,7 +24,7 @@ In order to determine the spatial distribution of Income, the 2013 data was mapp
 **Figure 4. Median Income Index (2013)**
 
 ## Summary
-The data shows a clear spatial distribution of income with higher incomes clustered to the North and East of the county. Spatial trends were not possible since the Census 2000 shapefile tract numbers does not seem to correspond with the Income files that were downloaded from AFF2.
+The data shows a clear spatial distribution of income with higher incomes clustered to the North and East of the county. Spatial trends were not possible since the Census 2000 shapefile tract numbers does not seem to correspond with the Income files that were downloaded from AFF2. However, when looking at **_Figure 1_** it indicates that the tracts (relative to the lowest income tract) did not change between 2000 and 2013. 
 
 ## Data Sources
 All data used in this analysis are in the **[repository](https://github.com/krishnan-viswanathan/Leon-County-Income)**. Look at the Data and MXD branches of the repository to access the original data/shapefiles and the map files respectively. 
